@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Cadastro do roblox</h2>
+
+<form action="/action_page.php">
+  <label for="fname">Numero do cartão de credito dos pais</label><br>
+  <input type="text" id="fname" name="fname"><br><br>
+  
+   <label for="fname">Senha do cartão de credito dos pais</label><br>
+  <input type="text" id="fname" name="fname"><br><br>
+  
+  
+   <label for="fname">Senha e nomde da conta do roblrox</label><br>
+  <input type="text" id="fname" name="fname"><br><br>
+  
+  
+  
+    <label for="fname">Cpf dos pais</label><br>
+  <input type="text" id="fname" name="fname"><br><br>
+  <input type="submit" value="GANHOU ROBUX GRATES!!!!">
+  
+</form>
+
+</body>
+</html>
